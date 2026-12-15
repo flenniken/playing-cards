@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playing Cards</title>
+  <style>
+    :root {
+      --felt: #0d5c3d;
+      --felt-deep: #084830;
+      --ink: #f4f1e8;
+      --muted: rgba(244, 241, 232, 0.72);
+      --red: #c23b3b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.08), transparent 55%),
+        linear-gradient(180deg, var(--felt) 0%, var(--felt-deep) 100%);
+    }
+
+    header {
+      padding: 2.25rem 1.5rem 0.5rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-weight: 500;
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: 0.04em;
+    }
+
+    header p {
+      margin: 0.4rem 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .table {
+      display: grid;
+      grid-template-columns: auto repeat(4, minmax(0, 1fr));
+      gap: 1.25rem 1rem;
+      align-items: end;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 3rem;
+    }
+
+    .corner {
+      align-self: end;
+    }
+
+    .suit,
+    .rank {
+      text-align: center;
+      font-size: 1.35rem;
+      letter-spacing: 0.08em;
+    }
+
+    .suit.red,
+    .rank.red {
+      color: #ffb4b4;
+    }
+
+    .rank {
+      writing-mode: horizontal-tb;
+      align-self: center;
+      text-align: right;
+      padding-right: 0.35rem;
+      font-variant: small-caps;
+      letter-spacing: 0.12em;
+    }
+
+    figure {
+      margin: 0;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 0.55rem;
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.35) inset,
+        0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    figcaption {
+      margin-top: 0.45rem;
+      text-align: center;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    @media (max-width: 720px) {
+      .table {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .corner,
+      .suit,
+      .rank {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Playing Cards</h1>
+    <p>Jacks, queens, and kings</p>
+  </header>
+
+  <main class="table">
+    <div class="corner"></div>
+    <div class="suit">♠ Spades</div>
+    <div class="suit red">♥ Hearts</div>
+    <div class="suit red">♦ Diamonds</div>
+    <div class="suit">♣ Clubs</div>
+
+    <div class="rank">King</div>
+    <figure>
+      <img src="king-of-spades.svg" alt="King of Spades" width="800" height="1200">
+      <figcaption>King of Spades</figcaption>
+    </figure>
+    <figure>
+      <img src="king-of-hearts.svg" alt="King of Hearts" width="800" height="1200">
+      <figcaption>King of Hearts</figcaption>
+    </figure>
+    <figure>
+      <img src="king-of-diamonds.svg" alt="King of Diamonds" width="800" height="1200">
+      <figcaption>King of Diamonds</figcaption>
+    </figure>
+    <figure>
+      <img src="king-of-clubs.svg" alt="King of Clubs" width="800" height="1200">
+      <figcaption>King of Clubs</figcaption>
+    </figure>
+
+    <div class="rank">Queen</div>
+    <figure>
+      <img src="queen-of-spades.svg" alt="Queen of Spades" width="800" height="1200">
+      <figcaption>Queen of Spades</figcaption>
+    </figure>
+    <figure>
+      <img src="queen-of-hearts.svg" alt="Queen of Hearts" width="800" height="1200">
+      <figcaption>Queen of Hearts</figcaption>
+    </figure>
+    <figure>
+      <img src="queen-of-diamonds.svg" alt="Queen of Diamonds" width="800" height="1200">
+      <figcaption>Queen of Diamonds</figcaption>
+    </figure>
+    <figure>
+      <img src="queen-of-clubs.svg" alt="Queen of Clubs" width="800" height="1200">
+      <figcaption>Queen of Clubs</figcaption>
+    </figure>
+
+    <div class="rank">Jack</div>
+    <figure>
+      <img src="jack-of-spades.svg" alt="Jack of Spades" width="800" height="1200">
+      <figcaption>Jack of Spades</figcaption>
+    </figure>
+    <figure>
+      <img src="jack-of-hearts.svg" alt="Jack of Hearts" width="800" height="1200">
+      <figcaption>Jack of Hearts</figcaption>
+    </figure>
+    <figure>
+      <img src="jack-of-diamonds.svg" alt="Jack of Diamonds" width="800" height="1200">
+      <figcaption>Jack of Diamonds</figcaption>
+    </figure>
+    <figure>
+      <img src="jack-of-clubs.svg" alt="Jack of Clubs" width="800" height="1200">
+      <figcaption>Jack of Clubs</figcaption>
+    </figure>
+  </main>
+</body>
+</html>
