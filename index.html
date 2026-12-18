@@ -47,10 +47,10 @@
 
     .table {
       display: grid;
-      grid-template-columns: auto repeat(4, minmax(0, 1fr));
+      grid-template-columns: auto repeat(4, minmax(0, 1fr)) 1rem minmax(0, 1fr);
       gap: 1.25rem 1rem;
       align-items: end;
-      max-width: 1100px;
+      max-width: 1320px;
       margin: 0 auto;
       padding: 1.75rem 1.5rem 3rem;
     }
@@ -82,11 +82,13 @@
 
     figure {
       margin: 0;
+      min-width: 0;
     }
 
     img {
       display: block;
       width: 100%;
+      min-width: 0;
       height: auto;
       aspect-ratio: 2 / 3;
       object-fit: contain;
@@ -112,8 +114,14 @@
 
       .corner,
       .suit,
-      .rank {
+      .rank,
+      .gap,
+      .spacer {
         display: none;
+      }
+
+      .joker {
+        order: 1;
       }
     }
   </style>
@@ -121,7 +129,7 @@
 <body>
   <header>
     <h1>Playing Cards</h1>
-    <p>Jacks, queens, and kings</p>
+    <p>Jacks, queens, kings, and the joker</p>
   </header>
 
   <main class="table">
@@ -130,6 +138,8 @@
     <div class="suit red">♥ Hearts</div>
     <div class="suit red">♦ Diamonds</div>
     <div class="suit">♣ Clubs</div>
+    <div class="spacer"></div>
+    <div class="suit">Joker</div>
 
     <div class="rank">King</div>
     <figure>
@@ -147,6 +157,11 @@
     <figure>
       <img src="king-of-clubs.svg" alt="King of Clubs" width="800" height="1200">
       <figcaption>King of Clubs</figcaption>
+    </figure>
+    <div class="spacer"></div>
+    <figure class="joker">
+      <img src="joker.svg" alt="Joker" width="800" height="1200">
+      <figcaption>Joker</figcaption>
     </figure>
 
     <div class="rank">Queen</div>
@@ -166,6 +181,8 @@
       <img src="queen-of-clubs.svg" alt="Queen of Clubs" width="800" height="1200">
       <figcaption>Queen of Clubs</figcaption>
     </figure>
+    <div class="spacer"></div>
+    <div class="gap"></div>
 
     <div class="rank">Jack</div>
     <figure>
@@ -184,6 +201,8 @@
       <img src="jack-of-clubs.svg" alt="Jack of Clubs" width="800" height="1200">
       <figcaption>Jack of Clubs</figcaption>
     </figure>
+    <div class="spacer"></div>
+    <div class="gap"></div>
   </main>
 </body>
 </html>
