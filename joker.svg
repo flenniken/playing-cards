@@ -12,6 +12,21 @@
  xmlns="http://www.w3.org/2000/svg"
  xmlns:svg="http://www.w3.org/2000/svg"
  xmlns:c2pa="http://c2pa.org/manifest">
+<defs
+ id="cardClipDefs">
+<clipPath
+ id="cardClip"
+ clipPathUnits="userSpaceOnUse">
+<rect
+ x="0"
+ y="0"
+ width="800"
+ height="1200"
+ rx="28"
+ ry="28" />
+</clipPath>
+</defs>
+
 <sodipodi:namedview
  id="namedview268"
  pagecolor="#ffffff"
@@ -31,10 +46,19 @@
  inkscape:window-y="33"
  inkscape:window-maximized="0"
  inkscape:current-layer="svg268" />
-<path
- transform="matrix(0.96 0 0 0.96 -6.10e-05 0)"
- d="M0 0L832 0L832 1248L0 1248L0 0Z"
- id="path1" />
+<g
+ clip-path="url(#cardClip)"
+ id="card">
+<rect
+ x="0"
+ y="0"
+ width="800"
+ height="1200"
+ fill="#000000"
+ id="cardBack" />
+<g
+ id="art"
+ transform="matrix(1.017766 0 0 1.010084 -6.088832 -5.040336)">
 <path
  fill="white"
  transform="matrix(0.96 0 0 0.96 -6.10e-05 0)"
@@ -1478,4 +1502,6 @@
  transform="matrix(0.96 0 0 0.96 -6.10e-05 0)"
  d="M596.00 716.10C596.40 716.03 597.49 717.45 596.94 717.50C596.51 717.55 595.11 716.26 596.00 716.10Z"
  id="path268" />
+</g>
+</g>
 </svg>
